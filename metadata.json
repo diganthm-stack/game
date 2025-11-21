@@ -1,0 +1,7 @@
+{
+  "name": "Physio-Jumper: Active Arcade",
+  "description": "A gamified fitness experience using computer vision. Control a character by performing Squats, Arm Raises, or Lunges. Inspired by platformer mechanics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
